@@ -30,15 +30,17 @@ Phone: +55 61 3107-3696
 -   Post-doctoral Fellow, McMaster University, August 2019 -- February 2020
 -   Post-doctoral Fellow, McMaster University, August 2014 -- July 2015.
 -   Assistant Professor of Statistics, Federal University of Goias, Brazil, November 2013 -- March 2017.
-
 ## Editorial Boards
 
--   Associate Editor, Journal of Applied Statistics.
--   Associate Editor, Journal of Statistical Theory and Practice.
--   Associate Editor, Communications in Statistics – Theory and Methods.
--   Associate Editor, Communications in Statistics - Simulation and Computation.
--   Associate Editor, Communications in Statistics: Case Studies, Data Analysis and Applications.
--   Associate Editor, Chilean Journal of Statistics.
+### Current
+-   Associate Editor, *Journal of Applied Statistics* (2021–present).
+-   Associate Editor, *Journal of Statistical Theory and Practice* (2022–present).
+-   Associate Editor, *Communications in Statistics – Theory and Methods* (2025–present).
+-   Associate Editor, *Communications in Statistics – Simulation and Computation* (2025–present).
+-   Associate Editor, *Communications in Statistics: Case Studies, Data Analysis and Applications* (2025–present).
+
+### Past
+-   Associate Editor, *Chilean Journal of Statistics* (2019–2025).
 
 ## Education
 
