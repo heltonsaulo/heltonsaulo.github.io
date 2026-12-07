@@ -407,21 +407,27 @@ explorations with data analytics](https://soche.cl/chjs/issues.html#vol15-number
 16. **João Pedro Moreira Pupe**. M.Sc. in Statistics (2025).  
     Title: *State GDP Forecasting: New Competitors versus Traditional Time Series Models*.  
     Institution: University of Brasília.
-17. **Junio Cesar dos Santos Melo** (co-supervisor). M.Sc. in Statistics (Current).  
-    Title: *Extended Unit-Log-Symmetric Regression Models*.  
+17. **Pedro Vianna Alves da Silva**. M.Sc. in Statistics (2026).  
+    Title: *Bivariate unit-log-symmetric regression models: Definition and Applications*.  
     Institution: University of Brasília.
-18. **Guilherme Bezerra Pujades Magalhaes** (co-supervisor). M.Sc. in Statistics (Current).  
-    Title: *Price Duration Models*.  
+21. **Tailine Juliana dos Santos Nonato**. M.Sc. in Statistics (2026).  
+    Title: *A length-biased Birnbaum--Saunders quantile regression model*.  
+    Institution: University of Brasília.    
+18. **Junio Cesar dos Santos Melo** (co-supervisor). M.Sc. in Statistics (Current).  
+    Title: *Regression Analysis in Unit Log-Symmetric Models*.  
     Institution: University of Brasília.
-19. **Thalis Caesar Alonso Venturini** (co-supervisor). M.Sc. in Statistics (Current).  
-    Title: *Simple Analytical Expressions for the Bias of Some Extended Gini Estimators under Gamma Mixture Populations*.  
+19. **Guilherme Bezerra Pujades Magalhaes** (co-supervisor). M.Sc. in Statistics (Current).  
+    Title: *A New Threshold Distribution for Autoregressive Conditional Duration Models*.  
     Institution: University of Brasília.
-20. **Pedro Vianna Alves da Silva**. M.Sc. in Statistics (Current).  
-    Title: *On a New Extreme Value ARMA Model: Characterization, Estimation, and Application to Extreme Air Pollution Events*.  
+20. **Júlia Garcia Ribeiro** (supervisor). M.Sc. in Statistics (Current).  
+    Title: *A Birnbaum–Saunders Autoregressive Moving Average Model for Extreme Value Quantiles*.  
     Institution: University of Brasília.
-21. **Tailine Juliana dos Santos Nonato**. M.Sc. in Statistics (Current).  
-    Title: *Length-Biased Birnbaum-Saunders Regression Models*.  
+21. **Robinson Sanchez Torres** (supervisor). M.Sc. in Statistics (Current).  
+    Title: *Quantile Birnbaum-Saunders-type autoregressive moving average models for leptokurtic positive time series*.  
     Institution: University of Brasília.
+
+    
+
 
 
 ## Undergraduate Supervision (Final Projects / Monographs)
@@ -471,6 +477,9 @@ explorations with data analytics](https://soche.cl/chjs/issues.html#vol15-number
 15. **João Victor de Oliveira Nogueira**. B.Sc. in Statistics (2025).  
     Title: *Forecasting the National Consumer Price Index: Traditional Time Series and Machine Learning Approaches*.  
     Institution: University of Brasília.
+16. **João Victor de Oliveira Nogueira**. B.Sc. in Statistics (2026).  
+    Title: *A Conditional Autoregressive Range Model Based on the Quantile Birnbaum–Saunders Distribution with Applications in Finance*.  
+    Institution: University of Brasília.
 
 ## Scientific Initiation Supervision (Undergraduate Research)
 
@@ -491,6 +500,7 @@ explorations with data analytics](https://soche.cl/chjs/issues.html#vol15-number
 
 ## Conference Scientific Committees
 
+-   26th National Symposium on Probability and Statistics (SINAPE), 2026.
 -   68th RBras, Data Science, Statistics and Postgraduate Studies: opportunities and challenges, 2024.
 -   17th Brazilian School of Regression Models, 2021.
 
