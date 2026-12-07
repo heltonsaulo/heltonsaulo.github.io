@@ -360,67 +360,67 @@ explorations with data analytics](https://soche.cl/chjs/issues.html#vol15-number
 ## Graduate Supervision
 
 1. **Mário Fernando de Sousa**. M.Sc. in Economics (2016).  
-   Title: *Two Essays on Birnbaum-Saunders Regression Models for Censored Data*.  
+   Title: *Two essays on Birnbaum-Saunders regression models for censored data*.  
    Institution: Federal University of Goiás.
 2. **Leandro Valerio Silva**. M.Sc. in Economics (2017).  
-   Title: *Control Charts for Monitoring Tax Revenue*.  
+   Title: *Control charts for monitoring tax revenue*.  
    Institution: Federal University of Goiás.
 3. **Douglas Pivato** (co-supervisor). M.Sc. in Economics (2017).  
-   Title: *Estimating the Optimal Time of a Concession Contract: Analysis of the Projects of the Third Stage of the Federal Highway Concession Program*.  
+   Title: *Estimating the optimal time of a concession contract: analysis of the projects of the third stage of the Federal Highway Concession Program*.  
    Institution: Federal University of Pelotas.
 4. **Danúbia Rodrigues da Cunha** (co-supervisor). M.Sc. in Economics (2018).  
-   Title: *Bivariate Regression Models: An Application to Mincerian Earnings Equations*.  
+   Title: *Bivariate regression models: an application to Mincerian earnings equations*.  
    Institution: Federal University of Goiás.
 5. **Marcelo dos Santos Ventura**. M.Sc. in Economics (2018).  
-   Title: *Monte Carlo Simulation Studies in Log-Symmetric Regression Models*.  
+   Title: *Monte Carlo simulation studies in log-symmetric regression models*.  
    Institution: Federal University of Goiás.
 6. **Rubens Batista de Souza**. M.Sc. in Statistics (2018).  
-   Title: *Birnbaum-Saunders Time Series Models*.  
+   Title: *Birnbaum-Saunders time series models*.  
    Institution: University of Brasília.
 7. **Regina dos Santos Resende Fortes**. M.Sc. in Statistics (2020).  
-   Title: *Birnbaum-Saunders Survival Model with Spatial Frailty*.  
+   Title: *Birnbaum-Saunders survival model with spatial frailty*.  
    Institution: University of Brasília.
 8. **Leonardo de Sousa Paiva**. M.Sc. in Statistics (2020).  
-   Title: *On a New Family of Discrete Distributions*.  
+   Title: *On a new family of discrete distributions*.  
    Institution: University of Brasília.
 9. **Alan da Silva**. M.Sc. in Statistics (2020).  
-   Title: *Quantile Regression with Asymmetric Distributions*.  
+   Title: *Quantile regression with asymmetric distributions*.  
    Institution: University of Brasília.
 10. **Ana Lívia Protázio Sá** (co-supervisor). M.Sc. in Statistics (2022).  
-    Title: *Bivariate Log-Symmetric Models: Theoretical Properties and Parameter Estimation*.  
+    Title: *Bivariate log-symmetric models: theoretical properties and parameter estimation*.  
     Institution: University of Brasília.
 11. **Shayane dos Santos Cordeiro**. M.Sc. in Statistics (2022).  
-    Title: *Symmetric Generalized Heckman Models*.  
+    Title: *Symmetric generalized Heckman models*.  
     Institution: University of Brasília.
 12. **Giovanna Valadares Borges**. M.Sc. in Statistics (2022).  
-    Title: *Parametric Quantile Regression for Income Data*.  
+    Title: *Parametric quantile regression for income data*.  
     Institution: University of Brasília.
 13. **Verônica Lelis Bittencourt**. M.Sc. in Statistics (2022).  
-    Title: *Parametric Quantile Regression for Extreme Events*.  
+    Title: *Parametric quantile regression for extreme events*.  
     Institution: University of Brasília.
 14. **João Victor Monteiros de Andrade** (co-supervisor). M.Sc. in Statistics (2025).  
-    Title: *Family of Multivariate Distributions for Modeling Data with Positive Support: Properties, Regression and Applications*.  
+    Title: *Family of multivariate distributions for modeling data with positive support: properties, regression and applications*.  
     Institution: University of Brasília.
 15. **Leonardo Santos** (co-supervisor). M.Sc. in Statistics (2025).  
-    Title: *Multivariate Asymmetric Distributions on the Unit Hypercube: Properties, Regression and Applications*.  
+    Title: *Multivariate asymmetric distributions on the unit hypercube: properties, regression and applications*.  
     Institution: University of Brasília.
 16. **João Pedro Moreira Pupe**. M.Sc. in Statistics (2025).  
-    Title: *State GDP Forecasting: New Competitors versus Traditional Time Series Models*.  
+    Title: *State GDP forecasting: new competitors versus traditional time series models*.  
     Institution: University of Brasília.
 17. **Pedro Vianna Alves da Silva**. M.Sc. in Statistics (2026).  
-    Title: *Bivariate unit-log-symmetric regression models: Definition and Applications*.  
+    Title: *Bivariate unit-log-symmetric regression models: definition and applications*.  
     Institution: University of Brasília.
 21. **Tailine Juliana dos Santos Nonato**. M.Sc. in Statistics (2026).  
     Title: *A length-biased Birnbaum--Saunders quantile regression model*.  
     Institution: University of Brasília.    
 18. **Junio Cesar dos Santos Melo** (co-supervisor). M.Sc. in Statistics (Current).  
-    Title: *Regression Analysis in Unit Log-Symmetric Models*.  
+    Title: *Regression analysis in unit log-symmetric models*.  
     Institution: University of Brasília.
 19. **Guilherme Bezerra Pujades Magalhaes** (co-supervisor). M.Sc. in Statistics (Current).  
-    Title: *A New Threshold Distribution for Autoregressive Conditional Duration Models*.  
+    Title: *A new threshold distribution for autoregressive conditional duration models*.  
     Institution: University of Brasília.
 20. **Júlia Garcia Ribeiro** (supervisor). M.Sc. in Statistics (Current).  
-    Title: *A Birnbaum–Saunders Autoregressive Moving Average Model for Extreme Value Quantiles*.  
+    Title: *A Birnbaum–Saunders autoregressive moving average model for extreme value quantiles*.  
     Institution: University of Brasília.
 21. **Robinson Sanchez Torres** (supervisor). M.Sc. in Statistics (Current).  
     Title: *Quantile Birnbaum-Saunders-type autoregressive moving average models for leptokurtic positive time series*.  
@@ -433,58 +433,58 @@ explorations with data analytics](https://soche.cl/chjs/issues.html#vol15-number
 ## Undergraduate Supervision (Final Projects / Monographs)
 
 1. **Rodrigo Alves de Oliveira**. B.Sc. in Statistics (2014).  
-   Title: *Estimation and Forecasting of Automobile Flow Series on the Caldas Novas–Morrinhos Highway*.  
+   Title: *Estimation and forecasting of automobile flow series on the Caldas Novas–Morrinhos highway*.  
    Institution: Federal University of Goiás.
 2. **Welder Batista de Oliveira**. B.Sc. in Statistics (2014).  
-   Title: *The Impact of Data Imprecision on Decision-Making for Optimal Location Selection*.  
+   Title: *The impact of data imprecision on decision-making for optimal location selection*.  
    Institution: Federal University of Goiás.
 3. **Navarro Mendes Santos Rosa**. B.Sc. in Statistics (2015).  
-   Title: *Birnbaum-Saunders Distribution Based on the Logistic Kernel and Some Inference Problems*.  
+   Title: *Birnbaum-Saunders distribution based on the logistic kernel and some inference problems*.  
    Institution: Federal University of Goiás.
 4. **Karollyna Barbosa Bie**. B.Sc. in Statistics (2015).  
-   Title: *Income Distributions and Their Applications in the Study of Income Inequality in Brazil*.  
+   Title: *Income distributions and their applications in the study of income inequality in Brazil*.  
    Institution: Federal University of Goiás.
 5. **Nathalia Rodrigues Damasceno**. B.Sc. in Statistics (2015).  
-   Title: *Cox Regression Models Applied to School Dropout Data*.  
+   Title: *Cox regression models applied to school dropout data*.  
    Institution: Federal University of Goiás.
 6. **Cristiely Gomes Pires**. B.Sc. in Statistics (2015).  
-   Title: *Air Quality Monitoring Using Attribute Control Charts Based on the Birnbaum-Saunders Distribution*.  
+   Title: *Air quality monitoring using attribute control charts based on the Birnbaum-Saunders distribution*.  
    Institution: Federal University of Goiás.
 7. **Isabela Paranhos Pinto**. B.Sc. in Statistics (2018).  
-   Title: *Analysis and Modeling of Work Absence Data Due to Health Problems Among Federal Public Servants*.  
+   Title: *Analysis and modeling of work absence data due to health problems among federal public servants*.  
    Institution: University of Brasília.
 8. **Rafael Amorim dos Santos**. B.Sc. in Statistics (2018).  
-   Title: *Bootstrap Control Charts for Log-Symmetric Percentiles*.  
+   Title: *Bootstrap control charts for log-symmetric percentiles*.  
    Institution: University of Brasília.
 9. **Renata Villas Boas Dias**. B.Sc. in Statistics (2018).  
-   Title: *Modeling Based on the Birnbaum-Saunders Distribution*.  
+   Title: *Modeling based on the Birnbaum-Saunders distribution*.  
    Institution: University of Brasília.
 10. **Eduardo Barreto Sulz**. B.Sc. in Statistics (2018).  
-    Title: *A Truncated Version of the Generalized Birnbaum-Saunders Distribution Applied to Risk Analysis*.  
+    Title: *A truncated version of the generalized Birnbaum-Saunders distribution applied to risk analysis*.  
     Institution: University of Brasília.
 11. **Vitor Macêdo Rocha**. B.Sc. in Statistics (2021).  
-    Title: *Bootstrap Control Charts for Skew Birnbaum-Saunders Percentiles*.  
+    Title: *Bootstrap control charts for skew Birnbaum-Saunders percentiles*.  
     Institution: University of Brasília.
 12. **Gabriel Tormin Alves**. B.Sc. in Statistics (2022).  
-    Title: *Quantile Regression in the Analysis of COVID-19 Fatality*.  
+    Title: *Quantile regression in the analysis of COVID-19 fatality*.  
     Institution: University of Brasília.
 13. **Mateus Barros Kilson**. B.Sc. in Statistics (2024).  
-    Title: *Bagging in Autoregressive Conditional Duration Models*.  
+    Title: *Bagging in autoregressive conditional duration models*.  
     Institution: University of Brasília.
 14. **Ana Clara Barbosa de França**. B.Sc. in Statistics (2025).  
-    Title: *Comparative Analysis of Statistical Models for IPCA Forecasting*.  
+    Title: *Comparative analysis of statistical models for IPCA forecasting*.  
     Institution: University of Brasília.
 15. **João Victor de Oliveira Nogueira**. B.Sc. in Statistics (2025).  
-    Title: *Forecasting the National Consumer Price Index: Traditional Time Series and Machine Learning Approaches*.  
+    Title: *Forecasting the National Consumer Price Index: traditional time series and machine learning approaches*.  
     Institution: University of Brasília.
-16. **João Victor de Oliveira Nogueira**. B.Sc. in Statistics (2026).  
-    Title: *A Conditional Autoregressive Range Model Based on the Quantile Birnbaum–Saunders Distribution with Applications in Finance*.  
+16. **Arthur Carvalho Roque**. B.Sc. in Statistics (2026).  
+    Title: *A conditional autoregressive range model based on the quantile Birnbaum–Saunders distribution with applications in finance*.  
     Institution: University of Brasília.
 
 ## Scientific Initiation Supervision (Undergraduate Research)
 
 1. **Khézia Ribeiro de Moura**. Scientific Initiation in Statistics (2021).  
-   Title: *Quantile Mixture Models with Application to Vaccine Antibody Concentration Data*.  
+   Title: *Quantile mixture models with application to vaccine antibody concentration data*.  
    Institution: University of Brasília.  
 
 
