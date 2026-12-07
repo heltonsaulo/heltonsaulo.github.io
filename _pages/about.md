@@ -19,9 +19,7 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-I am an Associate Professor of Statistics at the University of Brasília, Brazil. I hold a Ph.D. in Economics from the Federal University of Rio Grande do Sul, Brazil, and completed postdoctoral research in Statistics at McMaster University, Canada, and the University of Texas at Arlington, USA. My research interests include financial econometrics, statistical learning, and computational statistics.
-
-
+I am an Associate Professor of Statistics at the University of Brasília, Brazil. I hold a Ph.D. in Economics from the Federal University of Rio Grande do Sul, Brazil, and completed postdoctoral research in Statistics at McMaster University (Canada) and the University of Texas at Arlington (USA). My research interests include financial econometrics, statistical learning, and computational statistics.
 
 
 <h3>Editorial Duties</h3>
