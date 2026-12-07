@@ -425,6 +425,9 @@ explorations with data analytics](https://soche.cl/chjs/issues.html#vol15-number
 21. **Robinson Sanchez Torres** (supervisor). M.Sc. in Statistics (Current).  
     Title: *Quantile Birnbaum-Saunders-type autoregressive moving average models for leptokurtic positive time series*.  
     Institution: University of Brasília.
+22. **Guilherme Braga Pinto** (supervisor). M.Sc. in Statistics (Current).  
+    Title: *A conditional autoregressive range model based on the mode-parametrized Birnbaum-Saunders distribution*.  
+    Institution: University of Brasília.
 
     
 
