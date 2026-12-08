@@ -25,12 +25,12 @@ I am an Associate Professor of Statistics at the University of Brasília, Brazil
 <h3>Editorial Duties</h3>
 
 <ul>
-  <li>Associate Editor, <a href="https://www.tandfonline.com/toc/cjas20/current" style="color: blue;">Journal of Applied Statistics</a>, 2021–present</li>
-  <li>Associate Editor, <a href="https://www.springer.com/journal/42519/" style="color: blue;">Journal of Statistical Theory and Practice</a>, 2022–present</li>
-  <li>Associate Editor, <a href="https://www.tandfonline.com/journals/lsta20" style="color: blue;">Communications in Statistics – Theory and Methods</a>, 2025–present</li>
-  <li>Associate Editor, <a href="https://www.tandfonline.com/journals/lssp20" style="color: blue;">Communications in Statistics – Simulation and Computation</a>, 2025–present</li>
-  <li>Associate Editor, <a href="https://www.tandfonline.com/journals/ucas20" style="color: blue;">Communications in Statistics: Case Studies, Data Analysis and Applications</a>, 2025–present</li>
-  <li>Associate Editor, <a href="http://soche.cl/chjs/" style="color: blue;">Chilean Journal of Statistics</a>, 2019–2025</li>
+  <li>Associate Editor, <a href="https://www.tandfonline.com/toc/cjas20/current">Journal of Applied Statistics</a>, 2021–present</li>
+  <li>Associate Editor, <a href="https://www.springer.com/journal/42519/">Journal of Statistical Theory and Practice</a>, 2022–present</li>
+  <li>Associate Editor, <a href="https://www.tandfonline.com/journals/lsta20">Communications in Statistics – Theory and Methods</a>, 2025–present</li>
+  <li>Associate Editor, <a href="https://www.tandfonline.com/journals/lssp20">Communications in Statistics – Simulation and Computation</a>, 2025–present</li>
+  <li>Associate Editor, <a href="https://www.tandfonline.com/journals/ucas20">Communications in Statistics: Case Studies, Data Analysis and Applications</a>, 2025–present</li>
+  <li>Associate Editor, <a href="http://soche.cl/chjs/">Chilean Journal of Statistics</a>, 2019–2025</li>
 </ul>
 
 <h3>Topics of Research</h3> 
