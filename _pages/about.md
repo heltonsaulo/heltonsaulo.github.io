@@ -25,12 +25,12 @@ I am an Associate Professor of Statistics at the University of Brasília, Brazil
 <h3>Editorial Duties</h3>
 
 <ul>
-  <li>Associate Editor, <a href="https://www.tandfonline.com/toc/cjas20/current"><em>Journal of Applied Statistics</em></a>, 2021–present</li>
-  <li>Associate Editor, <a href="https://www.springer.com/journal/42519/"><em>Journal of Statistical Theory and Practice</em></a>, 2022–present</li>
-  <li>Associate Editor, <a href="https://www.tandfonline.com/journals/lsta20"><em>Communications in Statistics – Theory and Methods</em></a>, 2025–present</li>
-  <li>Associate Editor, <a href="https://www.tandfonline.com/journals/lssp20"><em>Communications in Statistics – Simulation and Computation</em></a>, 2025–present</li>
-  <li>Associate Editor, <a href="https://www.tandfonline.com/journals/ucas20"><em>Communications in Statistics: Case Studies, Data Analysis and Applications</em></a>, 2025–present</li>
-  <li>Associate Editor, <a href="http://soche.cl/chjs/"><em>Chilean Journal of Statistics</em></a>, 2019–2025</li>
+  <li>Associate Editor, <a href="https://www.tandfonline.com/toc/cjas20/current" style="color: blue;"><em>Journal of Applied Statistics</em></a>, 2021–present</li>
+  <li>Associate Editor, <a href="https://www.springer.com/journal/42519/" style="color: blue;"><em>Journal of Statistical Theory and Practice</em></a>, 2022–present</li>
+  <li>Associate Editor, <a href="https://www.tandfonline.com/journals/lsta20" style="color: blue;"><em>Communications in Statistics – Theory and Methods</em></a>, 2025–present</li>
+  <li>Associate Editor, <a href="https://www.tandfonline.com/journals/lssp20" style="color: blue;"><em>Communications in Statistics – Simulation and Computation</em></a>, 2025–present</li>
+  <li>Associate Editor, <a href="https://www.tandfonline.com/journals/ucas20" style="color: blue;"><em>Communications in Statistics: Case Studies, Data Analysis and Applications</em></a>, 2025–present</li>
+  <li>Associate Editor, <a href="http://soche.cl/chjs/" style="color: blue;"><em>Chilean Journal of Statistics</em></a>, 2019–2025</li>
 </ul>
 
 <h3>Topics of Research</h3> 
